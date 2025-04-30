@@ -28,6 +28,7 @@ define( 'ITSEC_ENCRYPTION_KEY', 'UlZITWx5I3h2Tjp+cz95QF9rLTE9TlJ0MkVhPUNMJXlwKmo
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
+
 define( 'DB_NAME', "moneytransfer" );
 
 /** Database username */
@@ -44,6 +45,12 @@ define( 'DB_CHARSET', 'utf8mb4' );
 
 /** The database collate type. Don't change this if in doubt. */
 define( 'DB_COLLATE', '' );
+
+
+// define('WP_HOME', 'http://moneytransfer.su');
+// define('WP_SITEURL', 'http://moneytransfer.su');
+define('FORCE_SSL_ADMIN', true);
+
 
 /**#@+
  * Authentication unique keys and salts.
@@ -64,7 +71,10 @@ define( 'AUTH_SALT',        'sYi5a</u-LLG4Shr?$W_wf0/ap6V@1&#`I2ZJC;$^Q:k0zGC_GM
 define( 'SECURE_AUTH_SALT', '{/Z8`Y{kTHO91 yU*q:PiNcAn+S mv^N;[fxJE2Rp1=9LrL9Q|)ArGClP8,_A&Kw' );
 define( 'LOGGED_IN_SALT',   'C))X^d6E/Xb32igPmkQN;jhAjC*:Kj2sRm58o</wQr NTyh$-8wey372^nH.kc:a' );
 define( 'NONCE_SALT',       ',@@dl+9%p=!X!l@Taw;]=ZxCf<A,eW4/A-PxSisqxGs!w$9nY4k=T5M7@DuzC8ou' );
-if (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https') {
+if (
+    isset($_SERVER['HTTP_X_FORWARDED_PROTO']) &&
+    $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https'
+) {
     $_SERVER['HTTPS'] = 'on';
 }
 /**#@-*/

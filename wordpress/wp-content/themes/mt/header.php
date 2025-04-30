@@ -201,6 +201,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div id="__next">
         <div class="__className_6afca0">
             <main>
+                <div id="top-of-the-page"></div>
                 <header class="fixed z-30 top-[10px] left-0 right-0 md:top-0 pointer-events-none">
                     <nav class="container md:hidden">
                         <div class="flex items-center justify-center">

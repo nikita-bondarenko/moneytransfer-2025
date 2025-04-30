@@ -2,6 +2,7 @@
     <div id="footer-section" class="absolute top-[-100px]"></div>
     <div class="container ">
         <div class="relative">
+        <div id="bottom-of-the-page" style="bottom: 40px" class="absolute left-[50%]"></div>
             <div
                 class="grid grid-cols-[392px_1fr_1fr] lg:grid-cols-[436px_1fr_1fr] gap-[140px] pb-[60px] pt-[70px] lg:pt-[74px] md:py-[29px] md:grid-cols-2 md:gap-y-[32px] md:gap-x-[19px] s:pt-[40px] s:pb-[30px] s:gap-0 s:grid-cols-1">
                 <div class="mb-[30px] md:mb-0 s:mb-[29px]"><img
@@ -52,6 +53,7 @@
             </div>
         </div>
     </div>
+    
 </footer>
 <div></div>
 </div>
@@ -121,7 +123,7 @@
         class=" z-[9999] fixed top-0 left-0 bottom-0 right-0 transition-opacity duration-700 modal opacity-0 pointer-events-none">
         <div class="modal-background z-10 w-full h-full relative bg-[rgba(86,129,228,0.26)] ">
             <div
-                class="modal-window absolute top-0 right-0 bottom-0 flex flex-col w-[360px] bg-txt-white translate-x-[105%] transition-all duration-700 s:w-full s:translate-x-0 s:translate-y-0 s:translate-y-[-105%]">
+                class="modal-window absolute top-0 right-0 bottom-0 flex flex-col w-[360px] bg-txt-white translate-x-[105%] duration-700 s:w-full s:translate-x-0 s:translate-y-0 s:translate-y-[-105%]">
                 <div class=" pl-[20px] pr-[9px] py-[16px] flex justify-between mb-[32px] s:py-[19px] s:mb-[23px]">
                     <img class=" lg:w-[113px] lg:h-[41px]" src="/wp-content/themes/mt/images/logo.svg"
                         alt="logo" /><button data-modal-id="menu-modal" class="modal-close-button w-[48px] h-[48px] "
@@ -150,6 +152,45 @@
             </div>
         </div>
     </div>
+    <div id="promotion-modal"
+        class=" z-[9999] fixed top-0 left-0 bottom-0 right-0 transition-opacity duration-700 modal opacity-0 pointer-events-none modal">
+        <div class="modal-background modal-wrapper z-10 w-full h-full relative bg-[rgba(86,129,228,0.26)] ">
+            <div class="promotion-modal__wrapper ">
+                <div class="promotion-modal__window modal-window">
+                    <div class="promotino-modal__background"></div>
+                    <button data-modal-id="promotion-modal"
+                        class="modal-close-button w-[28px] h-[28px] md:w-[48px] md:h-[48px] absolute top-[52px] right-[52px] md:top-[30px] md:right-[20px] z-10 pointer-events-auto"><span
+                            class="block w-[4px] h-[36px] bg-txt-black  absolute top-[50%] left-[50%] translate-y-[-50%] translate-x-[-50%] md:h-[34px] md:w-[2px] rotate-45"></span><span
+                            class="block w-[4px] h-[36px] bg-txt-black  absolute top-[50%] left-[50%] translate-y-[-50%] translate-x-[-50%] md:h-[34px] md:w-[2px] rotate-[135deg]"></span></button>
+
+
+                    <div class="promotion-modal__body">
+                        <span class="promotion-modal__decor">Акция!</span>
+                        <p class="promotion-modal__text">Скидка <br class="hidden s:inline"/>на&nbsp;первую закупку из&nbsp;Китая вместе с&nbsp;Money Transfer</p>
+                        <p class="promotion-modal__small-text">
+                            Делегируйте закупку команде&nbsp;МТ и&nbsp;получите скидку на&nbsp;комиссию сервиса:
+                        </p>
+                        <div class="promotion-modal__info-board">
+                            <div class="promotion-modal__info-block">
+                          
+                                <p class="info-block__text">25&nbsp;000&nbsp;₽, если сумма товаров в&nbsp;заказе от&nbsp;3&nbsp;000&nbsp;000&nbsp;₽</p>
+                            </div>
+                            <!-- <div class="promotion-modal__info-block">
+                                <span class="info-block__dot"></span>
+                                <p class="info-block__text">50&nbsp;000&nbsp;₽, если сумма <br />товаров в&nbsp;заказе
+                                    от&nbsp;2&nbsp;000&nbsp;000&nbsp;₽</p>
+                            </div> -->
+                        </div>
+                
+                    <a href="https://t.me/F4554FMT" target="_blank"
+                        class="promotion-modal__button button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] s:w-full">Получить
+                        скидку</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
 </div>
 </div>
 </div>

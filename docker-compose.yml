@@ -3,26 +3,34 @@ services:
     image: mysql:5.7
     container_name: moneytransfer-mysql
     restart: always
-    environment:
-      MYSQL_ROOT_PASSWORD: 5b7de276202ead841
-      MYSQL_DATABASE: moneytransfer
-      MYSQL_USER: moneytransfer
-      MYSQL_PASSWORD: kiydLZLmhFcf444F2
+    # environment:
+    #   MYSQL_ROOT_PASSWORD: 5b7de276202ead841
+    #   MYSQL_DATABASE: moneytransfer
+    #   MYSQL_USER: moneytransfer
+    #   MYSQL_PASSWORD: kiydLZLmhFcf444F2
     volumes:
       - ./mysql:/var/lib/mysql
     networks:
-      - traefik_net
+      - web
   wordpress:
     image: wordpress:latest
     container_name: moneytransfer
     restart: always
     volumes:
       - ./wordpress:/var/www/html:delegated
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.wp.rule=Host(`moneytransfer.su`)"
+      - "traefik.http.routers.wp.entrypoints=websecure"
+      - "traefik.http.routers.wp.tls.certresolver=myresolver"
+    ports:
+      - 80:80
     depends_on:
       - mysql
     networks:
-      - traefik_net
+      - web
 networks:
-  traefik_net:
-    name: "traefik_traefik_net"  # или какое имя у вас реально в Docker
+  web:
+    name: "web"  # или какое имя у вас реально в Docker
     external: true
+

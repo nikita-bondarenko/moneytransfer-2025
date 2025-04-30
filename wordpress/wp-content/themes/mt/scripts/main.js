@@ -1,35 +1,92 @@
+class Observer extends IntersectionObserver {
+  onEnter = null
+  onLeave = null
+
+  constructor({ target, onEnterHandler, onLeaveHandler,threshold = '0.1' }) {
+
+    const options = {
+      root: null,
+      rootMargin: "0px 0px 0px 0px",
+      threshold,
+    };
+    const onIntersect = (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          this.onEnter && this.onEnter()
+        } else {
+          this.onLeave && this.onLeave()
+        }
+      });
+    }
+    super(onIntersect, options)
+    this.onEnter = onEnterHandler
+    this.onLeave = onLeaveHandler
+    this.observe(target)
+  }
+}
+
+
 const initFaqItemsAnimation = () => {
   const faqItems = document.querySelectorAll(".faq-item");
+  const finServicesSection = document.getElementById("fin-services-wrapper");
+  const bottomOfThePage = document.getElementById("bottom-of-the-page")
+
+  const closeAccordionItem = ({ wrapper, openButton, text }) => {
+    const height = text.clientHeight;
+
+    wrapper.style.height = `${height}px`;
+    setTimeout(() => {
+      wrapper.style.height = `0px`;
+    });
+    openButton.style.transform = "rotate(0deg)";
+    wrapper.classList.remove("expanded");
+  }
+
+  const openAccordionItem = ({ wrapper, openButton, text }) => {
+    const height = text.clientHeight;
+
+    wrapper.style.height = `${height}px`;
+    openButton.style.pointerEvents = "none";
+    openButton.style.transform = "rotate(-45deg)";
+    wrapper.classList.add("expanded");
+
+    setTimeout(() => {
+      wrapper.style.height = `auto`;
+      openButton.style.pointerEvents = "auto";
+    }, 1000);
+  }
+  const setAccordionInitPosition = () => {
+    Array.from(faqItems).forEach((element) => {
+      const openButton = element.querySelector(".faq-item-open-button");
+      const wrapper = element.querySelector(".faq-item-wrapper");
+      const text = element.querySelector(".faq-item-text");
+      closeAccordionItem({ wrapper, openButton, text })
+    }
+    )
+  }
+  
   Array.from(faqItems).forEach((element) => {
     const openButton = element.querySelector(".faq-item-open-button");
     const wrapper = element.querySelector(".faq-item-wrapper");
     const text = element.querySelector(".faq-item-text");
 
     openButton.addEventListener("click", () => {
-      const height = text.clientHeight;
       if (wrapper.classList.value.includes("expanded")) {
-        wrapper.style.height = `${height}px`;
-        setTimeout(() => {
-          wrapper.style.height = `0px`;
-        });
-        openButton.style.transform = "rotate(0deg)";
-        wrapper.classList.remove("expanded");
+        closeAccordionItem({ wrapper, openButton, text })
       } else {
-        wrapper.style.height = `${height}px`;
-        openButton.style.pointerEvents = "none";
-        openButton.style.transform = "rotate(-45deg)";
-        wrapper.classList.add("expanded");
-
-        setTimeout(() => {
-          wrapper.style.height = `auto`;
-          openButton.style.pointerEvents = "auto";
-        }, 1000);
+        openAccordionItem({ wrapper, openButton, text })
       }
     });
   });
-};
+  [finServicesSection, bottomOfThePage].forEach(target => {
+    new Observer({ target, onEnterHandler: () => {
+      setAccordionInitPosition()
+    }})
+  })
+}
 
 const initModalOpenAnimation = () => {
+
   const openButtons = document.querySelectorAll(".modal-open-button");
   const modalCloseButtons = document.querySelectorAll(".modal-close-button");
   Array.from(modalCloseButtons).forEach((button) => {
@@ -47,6 +104,11 @@ const initModalOpenAnimation = () => {
     if (modal) {
       const modalBackground = modal.querySelector(".modal-background");
       const modalWindow = modal.querySelector(".modal-window");
+
+      if (modalId === "promotion-modal") {
+        setTimeout(() => { button.click() }, 4000)
+      }
+
       button.addEventListener("click", (e) => {
         e.preventDefault();
 
@@ -105,12 +167,14 @@ const initAppearanceAnimation = () => {
   });
 };
 
+
 const initFinServicesBlocksAppearence = () => {
   const switchButtons = Array.from(
     document.querySelectorAll(".fin-services-button")
   );
   const blocks = Array.from(document.querySelectorAll(".fin-services-block"));
   const wrapper = document.getElementById("fin-services-wrapper");
+
 
   switchButtons.forEach((button) => {
     const blockId = button.getAttribute("data-block-id");
@@ -135,13 +199,8 @@ const initFinServicesBlocksAppearence = () => {
       });
     });
   });
-  setTimeout(() => {
-    switchButtons[0].click();
-  }, 100);
+  switchButtons[0].click()
 
-  window.addEventListener("resize", () => {
-    switchButtons[0].click();
-  });
 };
 
 const nativeCarousel = (selector) => {
@@ -191,7 +250,22 @@ const nativeCarousel = (selector) => {
         });
       })
     );
+
+    const top = document.getElementById("top-of-the-page")
+    const faqSection = document.getElementById("faq-section")
+    const setInitScrollPosition = () => {
+      track.scrollTo({
+        left: 0,
+      });
+    }
+
+    [top, faqSection].forEach((target) => {
+      new Observer({
+        target, onEnterHandler: setInitScrollPosition
+      })
+    })
   });
+
 };
 
 const initFinServiceCarousel = () => {
@@ -199,22 +273,11 @@ const initFinServiceCarousel = () => {
 };
 
 const initAppearenceAnimationOnScroll = () => {
-  function onIntersect(entries, observer) {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.style.opacity = 1;
-      }
-    });
-  }
-
-  const options = {
-    root: null, // null = viewport
-    rootMargin: "0px 0px 0px 0px",
-    threshold: [0.5]
-  };
-  const observer = new IntersectionObserver(onIntersect, options);
   const elements = document.querySelectorAll(".appeare-animation");
-  Array.from(elements).forEach((element) => observer.observe(element));
+  Array.from(elements).forEach((target) => {
+    new Observer({target, onEnterHandler: () => {target.style.opacity = 1}})
+  });
+
 };
 
 document.addEventListener("DOMContentLoaded", () => {

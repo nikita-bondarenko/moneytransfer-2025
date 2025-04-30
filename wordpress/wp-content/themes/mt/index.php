@@ -3,13 +3,13 @@
     <section
         class="min-h-[732px] rounded-b-[30px] overflow-hidden relative z-0 lg:min-h-[663px] md:min-h-[466px] md:rounded-b-[20px] s:min-h-[486px] mb-[40px] md:mb-[30px]">
         <div
-            class="appear-first opacity-0 absolute z-0 top-0 right-0 left-0 bottom-0 bg-bg-blue-sky transition-all duration-[1500ms]">
+            class="appear-first opacity-0 absolute z-0 top-0 right-0 left-0 bottom-0 bg-bg-blue-sky transition-opacity duration-[1500ms]">
             <div
-                class="absolute left-[-134px] bottom-0 w-[854px] lg:left-[-253px] lg:bottom-[-78px] lg:w-[873px] md:w-[550px] md:bottom-[-3px] md:left-[-251px] [&amp;]:s:left-[-409px] [&amp;]:s:bottom-auto [&amp;]:s:top-[-6px] [&amp;]:s:w-[563px]">
+                class="hero-background-left absolute left-[-134px] bottom-0 w-[854px] z-10 lg:left-[-253px] lg:bottom-[-78px] lg:w-[873px] md:w-[550px] md:bottom-[-3px] md:left-[-251px] [&amp;]:s:left-[-409px] [&amp;]:s:bottom-auto [&amp;]:s:top-[-6px] [&amp;]:s:w-[563px]">
                 <picture>
                     <source media="(max-width: 900px)"
-                        srcSet="/wp-content/themes/mt/images/IMG_Main_screen_1-mobile.webp" />
-                    <img style="object-fit:contain" src="/wp-content/themes/mt/images/IMG_Main_screen_1-desktop.webp"
+                        srcSet="/wp-content/themes/mt/images/IMG_Main_screen_1-mobile.1.webp" />
+                    <img style="object-fit:contain" src="/wp-content/themes/mt/images/IMG_Main_screen_1-desktop.1.webp"
                         alt="" class="w-full h-full" loading="lazy" />
                 </picture>
             </div>
@@ -23,7 +23,7 @@
             </div>
         </div>
         <div
-            class="appear-second container opacity-0 flex relative z-10 flex-col items-center pt-[193px] lg:pt-[199px] md:pt-[161px] s:pt-[191px] transition-all duration-[3000ms] ease-in-out">
+            class="appear-second container opacity-0 flex relative z-10 flex-col items-center pt-[193px] lg:pt-[199px] md:pt-[161px] s:pt-[191px] transition-opacity duration-[3000ms] ease-in-out">
             <h1
                 class="text-txt-black text-[72px] text-center leading-[114%] font-bold lg:text-[68px] md:text-[40px] s:text-[30px]  mb-[28px] lg:mb-[42px] md:mb-[24px] max-w-[700px] md:max-w-[420px] s:max-w-[360px]">
                 Платежный агент <br />для бизнеса <br />и&nbsp;частных лиц</h1><a target="_blank"
@@ -115,7 +115,7 @@
                 <div class="appeare-animation opacity-0 transition-all duration-[1500ms] ease-in-out">
                     <div class="flex justify-center gap-[20px] mb-[30px] md:mb-[20px] s:gap-[10px] s:flex-wrap">
                         <button data-block-id="buisness"
-                            class="fin-services-button text-[22px] hover:bg-interactive-hover-secondary font-semibold leading-[140%] flex items-center justify-center rounded-[30px] px-[20px] min-w-[210px] h-[55px] bg-interactive-grey-not-active lg:min-w-[174px] lg:h-[45px] lg:text-[16px] s:min-w-[155px] s:h-[45px] s:text-[14px] s:px-0">Бизнесу</button><button
+                            class="fin-services-button fin-services-active-button text-[22px] hover:bg-interactive-hover-secondary font-semibold leading-[140%] flex items-center justify-center rounded-[30px] px-[20px] min-w-[210px] h-[55px] bg-interactive-grey-not-active lg:min-w-[174px] lg:h-[45px] lg:text-[16px] s:min-w-[155px] s:h-[45px] s:text-[14px] s:px-0">Бизнесу</button><button
                             data-block-id="personal"
                             class="fin-services-button text-[22px] hover:bg-interactive-hover-secondary font-semibold leading-[140%] flex items-center justify-center rounded-[30px] px-[20px] min-w-[210px] h-[55px] bg-interactive-grey-not-active lg:min-w-[174px] lg:h-[45px] lg:text-[16px] s:min-w-[155px] s:h-[45px] s:text-[14px] s:px-0">Частным
                             лицам</button>
@@ -123,7 +123,7 @@
                     <div id="fin-services-wrapper"
                         class=" relative mx-[-12px]  transition-all  md:mx-[-10px] s:mr-[10px]" style="height:auto">
                         <div data-block-id="buisness"
-                            class="fin-services-block absolute top-0 left-0 right-0 opacity-0 md:pointer-events-none transition-all duration-700">
+                            class="fin-services-block fin-services-active-block absolute top-0 left-0 right-0 opacity-0 md:pointer-events-none transition-all duration-700">
                             <div>
                                 <div class="my-carousel-container my-carousel">
                                     <div class="my-carousel-track">
@@ -291,6 +291,17 @@
                             </div>
                         </div>
                     </div>
+                    <div class="promotion">
+                        <div class="promotion__background">
+                        </div>
+                        <div class="promotion__body">
+                            <p class="promotion__content">
+                                <span class="promotion__decor">Акция!</span>
+                                Скидка от&nbsp;25&nbsp;000&nbsp;₽ на&nbsp;первую закупку из&nbsp;Китая вместе с&nbsp;Мoney Transfer
+                            </p>
+                            <button data-modal-id="promotion-modal" class="promotion__button button-prime modal-open-button hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] s:w-full">Подробнее</button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -432,7 +443,7 @@
                     </picture>
                 </div>
                 <div
-                    class="absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] w-[1415px] h-[442px]  md:h-[288px] md:w-[577px] s:w-full s:h-[70%] s:top-[26px] s:translate-y-0 background-blur">
+                    class="absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] h-[442px] md:h-[288px] s:h-[70%] s:top-[26px] s:translate-y-0 background-blur">
                 </div>
             </div>
         </section>
@@ -511,7 +522,7 @@
                 </picture>
             </div>
             <div
-                class="absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] w-[1415px] h-[442px]  md:h-[288px] md:w-[577px] s:w-full s:h-[70%] s:top-[26px] s:translate-y-0 background-blur">
+                class="absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] h-[442px]  md:h-[288px] s:w-full s:h-[70%] s:top-[26px] s:translate-y-0 background-blur">
             </div>
         </div>
     </section>
