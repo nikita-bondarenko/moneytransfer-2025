@@ -417,6 +417,20 @@
             </div>
         </div>
     </section>
+    <section class="section-indent cert title-secondary">
+    <div class="container ">
+        <h2 class="cert__title">МT — участник международного мероприятия Blockchain Forum</h2>
+        <div class="cert__image-box">         
+            <div class="cert__greyscale">
+                <img class="cert__image" srcset="/wp-content/themes/mt/images/certificate-greyscale-desktop.webp 1200w, /wp-content/themes/mt/images/certificate-greyscale-mobile.webp 800w" sizes="100vw" alt="">
+
+            </div>
+            <div class="cert__colors">
+                <img class="cert__image" srcset="/wp-content/themes/mt/images/certificate-colors-desktop.webp 1200w, /wp-content/themes/mt/images/certificate-colors-mobile.webp 800w" sizes="100vw" alt="">
+            </div>     
+        </div>
+    </div>
+    </section>
     <div>
         <section
             class="section-indent relative rounded-[30px] overflow-hidden md:rounded-[20px] max-w-[1920px] mx-auto">
