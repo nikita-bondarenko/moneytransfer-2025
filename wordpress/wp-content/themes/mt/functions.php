@@ -34,8 +34,8 @@ function theme_styles_and_scripts()
 
 	//Enqueue main theme style	
 	//Enqueue additional .css files
-	wp_enqueue_style('styles-1', get_template_directory_uri() . '/_next/static/css/021e50c0da58b3e3.css', array(), $ver);
-	wp_enqueue_style('styles-2', get_template_directory_uri() . '/_next/static/css/e5edd72f07c20099.css', array(), $ver);
+	wp_enqueue_style('styles-1', get_template_directory_uri() . '/css/021e50c0da58b3e3.css', array(), $ver);
+	wp_enqueue_style('styles-2', get_template_directory_uri() . '/css/e5edd72f07c20099.css', array(), $ver);
 
 	//Enqueue .js files	
 	// wp_enqueue_script('main-js', $js_url . 'main.js', array('jquery'), $ver);
