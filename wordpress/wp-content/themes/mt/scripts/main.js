@@ -280,6 +280,15 @@ const initAppearenceAnimationOnScroll = () => {
 
 };
 
+const initPromitionModalPozitionSetting = () => {
+const modalBody = document.querySelector(".promotion-modal__window")
+const paddingTop = (innerHeight - modalBody.clientHeight - 60)/2 
+if (innerWidth>1200 && paddingTop > 0) {
+  modalBody.style.marginTop = `${paddingTop}px`
+
+}
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initFaqItemsAnimation();
   initModalOpenAnimation();
@@ -288,4 +297,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initFinServicesBlocksAppearence();
   initFinServiceCarousel();
   initAppearenceAnimationOnScroll();
+  initPromitionModalPozitionSetting()
 });
