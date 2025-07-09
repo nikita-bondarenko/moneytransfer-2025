@@ -47,7 +47,7 @@
                     class="text-txt-blue text-[20px] max-w-[824px] leading-[128%] font-medium lg:text-[16px] lg:max-w-[726px] md:max-w-[374px] md:text-[12px] s:text-[14px]  s:max-w-none s:leading-[125%]">
                     Сайт не&nbsp;является публичной офертой и&nbsp;носит исключительно
                     информационный характер. Для получения более точной информации, пожалуйста,
-                    свяжитесь с&nbsp;нами.</p><a target="_blank" href="https://t.me/F4554FMT"
+                    свяжитесь с&nbsp;нами.</p><a target="_blank" id="footer-contact-us-button" href="https://t.me/F4554FM_Sales"
                     class="button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] shrink-0 mr-[20px] lg:mr-[11px] md:mr-0 md:w-[227px] s:w-full">Связаться
                     с нами</a>
             </div>
@@ -145,7 +145,7 @@
                                     class="modal-close-button text-[16px] font-medium leading-[122%] ">Контакты</a>
                             </li>
                         </ul>
-                    </nav><a target="_blank" href="https://t.me/F4554FMT"
+                    </nav><a target="_blank" href="https://t.me/F4554FM_Sales"
                         class="button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] modal-close-button [&amp;]:w-full "
                         data-modal-id="menu-modal">Связаться с нами</a>
                 </div>
@@ -182,7 +182,7 @@
                             </div> -->
                         </div>
                 
-                    <a href="https://t.me/F4554FMT" target="_blank"
+                    <a id="promotion-modal-get-discount-button" href="https://t.me/F4554FM_Sales" target="_blank"
                         class="promotion-modal__button button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] s:w-full">Получить
                         скидку</a>
                 </div>

@@ -51,6 +51,30 @@ define( 'DB_COLLATE', '' );
 // define('WP_SITEURL', 'http://moneytransfer.su');
 define('FORCE_SSL_ADMIN', true);
 
+// Настройки для работы с Cloudflare
+define('WP_HOME', 'https://moneytransfer.su');
+define('WP_SITEURL', 'https://moneytransfer.su');
+
+// Cloudflare и обратный прокси настройки
+if (isset($_SERVER['HTTP_CF_CONNECTING_IP'])) {
+    $_SERVER['REMOTE_ADDR'] = $_SERVER['HTTP_CF_CONNECTING_IP'];
+}
+
+// Доверяем Cloudflare proxy заголовкам
+if (isset($_SERVER['HTTP_X_FORWARDED_FOR'])) {
+    $ips = explode(',', $_SERVER['HTTP_X_FORWARDED_FOR']);
+    $_SERVER['REMOTE_ADDR'] = trim($ips[0]);
+}
+
+// Принудительно устанавливаем HTTPS через Cloudflare
+if (isset($_SERVER['HTTP_CF_VISITOR'])) {
+    $cf_visitor = json_decode($_SERVER['HTTP_CF_VISITOR'], true);
+    if ($cf_visitor && isset($cf_visitor['scheme']) && $cf_visitor['scheme'] === 'https') {
+        $_SERVER['HTTPS'] = 'on';
+        $_SERVER['SERVER_PORT'] = '443';
+        $_SERVER['REQUEST_SCHEME'] = 'https';
+    }
+}
 
 /**#@+
  * Authentication unique keys and salts.
@@ -103,6 +127,19 @@ define( 'WP_DEBUG', false );
 
 /* Add any custom values between this line and the "stop editing" line. */
 
+// SMTP настройки для mail.ru
+define('WPMS_ON', true);
+define('WPMS_SMTP_HOST', 'smtp.mail.ru');
+define('WPMS_SMTP_PORT', 465); // 465 для SSL или 587 для TLS
+define('WPMS_SSL', 'ssl'); // или 'tls'
+define('WPMS_SMTP_AUTH', true);
+define('WPMS_SMTP_USER', 'n.b@bart-group.com'); // Ваш email на mail.ru
+define('WPMS_SMTP_PASS', 'fYBiEyXmLhpUrqLrgJWs'); // Ваш пароль или пароль приложения
+define('WPMS_SMTP_AUTOTLS', true);
+
+// Настройки отправителя
+define('WPMS_MAIL_FROM', 'n.b@bart-group.com'); // Email отправителя
+define('WPMS_MAIL_FROM_NAME', 'MoneyTransfer'); // Имя отправителя
 
 
 /* That's all, stop editing! Happy publishing. */

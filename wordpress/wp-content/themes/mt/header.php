@@ -14,8 +14,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta name="yandex-verification" content="724901504832f038" />
 <!-- Yandex.Metrika counter -->
-<script type="text/javascript" >
-   (function(m,e,t,r,i,k,a){m[i]=m[i]function(){(m[i].a=m[i].a[]).push(arguments)};
+<script type="text/javascript" nonce="<?= time()?>">
+    
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
    m[i].l=1*new Date();
    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
@@ -28,6 +29,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         webvisor:true,
         ecommerce:"dataLayer"
    });
+
 </script>
 <style >
         .logos-track {
@@ -198,6 +200,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <link rel="preload" as="image" href="/wp-content/themes/mt/images/partners-4.png" />
     <link rel="preload" as="image" href="/wp-content/themes/mt/images/partners-5.png" />
     <link rel="preload" as="image" href="/wp-content/themes/mt/images/kaizen.png" />
+        <link rel="preload" as="image" href="/wp-content/themes/mt/images/map.png" />
+
     <div id="__next">
         <div class="__className_6afca0">
             <main>

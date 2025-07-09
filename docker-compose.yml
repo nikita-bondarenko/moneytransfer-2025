@@ -18,17 +18,24 @@ services:
     restart: always
     volumes:
       - ./wordpress:/var/www/html:delegated
-    labels:
-      - "traefik.enable=true"
-      - "traefik.http.routers.wp.rule=Host(`moneytransfer.su`)"
-      - "traefik.http.routers.wp.entrypoints=websecure"
-      - "traefik.http.routers.wp.tls.certresolver=myresolver"
-    ports:
-      - 80:80
     depends_on:
       - mysql
     networks:
       - web
+    labels:
+      - "traefik.enable=true"
+      # HTTP роутер - основной для Cloudflare
+      - "traefik.http.routers.moneytransfer-http.rule=Host(`moneytransfer.su`)"
+      - "traefik.http.routers.moneytransfer-http.entrypoints=web"
+      - "traefik.http.routers.moneytransfer-http.service=moneytransfer"
+      # HTTPS роутер - для прямого доступа
+      - "traefik.http.routers.moneytransfer-https.rule=Host(`moneytransfer.su`)"
+      - "traefik.http.routers.moneytransfer-https.entrypoints=websecure"
+      - "traefik.http.routers.moneytransfer-https.tls.certresolver=myresolver"
+      - "traefik.http.routers.moneytransfer-https.service=moneytransfer"
+      # Сервис
+      - "traefik.http.services.moneytransfer.loadbalancer.server.port=80"
+
 networks:
   web:
     name: "web"  # или какое имя у вас реально в Docker

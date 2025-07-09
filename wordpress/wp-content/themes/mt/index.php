@@ -27,7 +27,8 @@
             <h1
                 class="text-txt-black text-[72px] text-center leading-[114%] font-bold lg:text-[68px] md:text-[40px] s:text-[30px]  mb-[28px] lg:mb-[42px] md:mb-[24px] max-w-[700px] md:max-w-[420px] s:max-w-[360px]">
                 Платежный агент <br />для бизнеса <br />и&nbsp;частных лиц</h1><a target="_blank"
-                href="https://t.me/F4554FMT"
+                id="hero-consultation-button"
+                href="https://t.me/F4554FM_Sales"
                 class="button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] s:w-full">Получить
                 консультацию</a>
         </div>
@@ -54,7 +55,9 @@
                         src="/wp-content/themes/mt/images/partners-5.png" alt="logo"
                         class="jsx-e933ed8e77a0c54c w-[143px] h-[38px]" /><img
                         src="/wp-content/themes/mt/images/kaizen.png" alt="logo"
-                        class="jsx-e933ed8e77a0c54c w-[97px] h-[42px]" /><img
+                        class="jsx-e933ed8e77a0c54c w-[97px] h-[42px]" />
+                        <img alt="logo" src="/wp-content/themes/mt/images/map.png" class="w-[97px] h-[42px]"/>
+                        <img
                         src="/wp-content/themes/mt/images/partners-0.png" alt="logo"
                         class="jsx-e933ed8e77a0c54c w-[154px] h-[20px]" /><img
                         src="/wp-content/themes/mt/images/korex.png" alt="logo"
@@ -68,7 +71,9 @@
                         src="/wp-content/themes/mt/images/partners-5.png" alt="logo"
                         class="jsx-e933ed8e77a0c54c w-[143px] h-[38px]" /><img
                         src="/wp-content/themes/mt/images/kaizen.png" alt="logo"
-                        class="jsx-e933ed8e77a0c54c w-[97px] h-[42px]" /><img
+                        class="jsx-e933ed8e77a0c54c w-[97px] h-[42px]" />
+                        <img alt="logo" src="/wp-content/themes/mt/images/map.png" class="w-[97px] h-[42px]"/>
+                        <img
                         src="/wp-content/themes/mt/images/partners-0.png" alt="logo"
                         class="jsx-e933ed8e77a0c54c w-[154px] h-[20px]" /><img
                         src="/wp-content/themes/mt/images/korex.png" alt="logo"
@@ -82,7 +87,9 @@
                         src="/wp-content/themes/mt/images/partners-5.png" alt="logo"
                         class="jsx-e933ed8e77a0c54c w-[143px] h-[38px]" /><img
                         src="/wp-content/themes/mt/images/kaizen.png" alt="logo"
-                        class="jsx-e933ed8e77a0c54c w-[97px] h-[42px]" /><img
+                        class="jsx-e933ed8e77a0c54c w-[97px] h-[42px]" />
+                        <img alt="logo" src="/wp-content/themes/mt/images/map.png" class="w-[97px] h-[42px]"/>
+                        <img
                         src="/wp-content/themes/mt/images/partners-0.png" alt="logo"
                         class="jsx-e933ed8e77a0c54c w-[154px] h-[20px]" /><img
                         src="/wp-content/themes/mt/images/korex.png" alt="logo"
@@ -96,7 +103,9 @@
                         src="/wp-content/themes/mt/images/partners-5.png" alt="logo"
                         class="jsx-e933ed8e77a0c54c w-[143px] h-[38px]" /><img
                         src="/wp-content/themes/mt/images/kaizen.png" alt="logo"
-                        class="jsx-e933ed8e77a0c54c w-[97px] h-[42px]" /></div>
+                        class="jsx-e933ed8e77a0c54c w-[97px] h-[42px]" />
+                     <img alt="logo" src="/wp-content/themes/mt/images/map.png" class="w-[97px] h-[42px]"/>
+                    </div>
                 <div style="background:linear-gradient(270deg, rgba(247, 247, 247, 0) 0%, #F7F7F7 67.6%)"
                     class="jsx-e933ed8e77a0c54c absolute top-0 bottom-0 left-0 w-[195px] s:w-[30%]">
                 </div>
@@ -299,7 +308,7 @@
                                 <span class="promotion__decor">Акция!</span>
                                 Скидка от&nbsp;25&nbsp;000&nbsp;₽ на&nbsp;первую закупку из&nbsp;Китая вместе с&nbsp;Мoney Transfer
                             </p>
-                            <button data-modal-id="promotion-modal" class="promotion__button button-prime modal-open-button hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] s:w-full">Подробнее</button>
+                            <button id="promotion-section-button" data-modal-id="promotion-modal" class="promotion__button button-prime modal-open-button hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] s:w-full">Подробнее</button>
                         </div>
                     </div>
                 </div>
@@ -443,7 +452,8 @@
                 <p
                     class="mt-[28px] text-[28px] leading-[128%] font-medium text-center lg:max-w-[375px] lg:text-[24px] md:max-w-[293px] md:mt-[12px] md:text-[16px] s:max-w-none s:px-[14px]">
                     Получайте вознаграждение за&nbsp;каждую проведенную сделку</p><a target="_blank"
-                    href="https://t.me/F4554FMT"
+                    id="referral-program-button"
+                    href="https://t.me/F4554FM_Sales"
                     class="button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] mt-[38px] md:mt-[24px] s:w-full">Связаться
                     с нами</a>
             </div>
@@ -508,7 +518,7 @@
                     class="rounded-[20px] shadow-[0_4px_9.6px_rgba(0,0,0,0.03)]  bg-bg-white-cards flex items-center justify-between py-[45px] px-[40px] lg:py-[51px] lg:pr-[51px] md:p-[20px] s:flex-col s:items-center gap-[24px] s:p-[20px]">
                     <p
                         class="font-bold leading-[122%] text-[30px] lg:text-[26px] md:text-[18px] s:text-center s:max-w-[236px] s:text-[16px]">
-                        Больше информации об услуге платежный агент</p><button data-modal-id="faq-modal"
+                        Больше информации об услуге платежный агент</p><button id="faq-modal-button" data-modal-id="faq-modal"
                         class="button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] modal-open-button md:w-[209px] s:w-[280px] s:max-w-full">Подробнее</button>
                 </div>
             </div>
@@ -522,7 +532,7 @@
             <h2
                 class="title-secondary max-w-[1227px] text-center lg:max-w-[990px] md:max-w-[558px] s:px-[68px] s:max-w-none ">
                 Совершайте безналичные <br />переводы с&nbsp;MT без&nbsp;экономических
-                и&nbsp;географических границ </h2><a target="_blank" href="https://t.me/F4554FMT"
+                и&nbsp;географических границ </h2><a target="_blank" id="make-transfer-contact-us-button" href="https://t.me/F4554FM_Sales"
                 class="button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] mt-[38px] md:mt-[24px] s:w-full">Связаться
                 с нами</a>
         </div>
