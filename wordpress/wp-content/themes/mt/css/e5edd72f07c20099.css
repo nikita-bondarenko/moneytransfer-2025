@@ -3178,6 +3178,108 @@ opacity: 100;
 }
 
 
+.footer-logo {
+  margin-bottom: 44px;
+}
+.address {
+  margin-bottom: 20px;
+
+}
+.contacts {
+  margin-bottom: 20px;
+
+}
+.copyrights {
+  margin-bottom: 20px;
+
+}
+
+.phone {
+  font-family: "Nunito";
+}
+
+.address.mobile, .contacts.mobile {
+  display: none;
+}
+
+.footer-menu {
+  margin-top: 112px;
+}
+
+.footer-docs {
+  margin-top: 112px;
+
+}
+
+@media (max-width: 1885px) {
+.footer-docs {
+  margin-top: 100px;
+
+}
+.footer-menu {
+  margin-top: 100px;
+}
+
+}
+
+@media (max-width: 1200px) {
+.footer-logo {
+  margin-bottom: 12px
+}
+
+.footer-menu {
+  margin-top: 0px;
+}
+
+.footer-docs {
+  margin-top: 0px;
+
+}
+
+.copyrights {
+  margin-bottom: 0px;
+}
+
+.footer-info {
+
+}
+
+.address {
+grid-row-start: 3;
+grid-column-start: 1;
+max-width: 300px;
+margin-bottom: 0px;
+}
+
+.contacts {
+grid-row-start: 3;
+grid-column-start: 2;
+margin-bottom: 0px;
+
+}
+
+.address.mobile, .contacts.mobile {
+display: block;
+}
+}
+
+@media (max-width: 766px) {
+  .address {
+grid-row-start: 4;
+grid-column-start: 1;
+max-width: 227px;
+margin-top: 30px;
+}
+
+.contacts {
+grid-row-start: 5;
+grid-column-start: 1;
+margin-top: 12px;
+max-width: 227px;
+
+}
+}
+
 
 
 

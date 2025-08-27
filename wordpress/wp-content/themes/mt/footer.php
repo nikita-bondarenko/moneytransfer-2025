@@ -2,17 +2,27 @@
     <div id="footer-section" class="absolute top-[-100px]"></div>
     <div class="container ">
         <div class="relative">
-        <div id="bottom-of-the-page" style="bottom: 40px" class="absolute left-[50%]"></div>
+            <div id="bottom-of-the-page" style="bottom: 40px" class="absolute left-[50%]"></div>
             <div
                 class="grid grid-cols-[392px_1fr_1fr] lg:grid-cols-[436px_1fr_1fr] gap-[140px] pb-[60px] pt-[70px] lg:pt-[74px] md:py-[29px] md:grid-cols-2 md:gap-y-[32px] md:gap-x-[19px] s:pt-[40px] s:pb-[30px] s:gap-0 s:grid-cols-1">
-                <div class="mb-[30px] md:mb-0 s:mb-[29px]"><img
-                        class="w-[180px] h-[65px] mb-[24px] lg:mb-[26px] lg:w-[152px] lg:h-[55px] md:w-[148px] md:h-[53px] md:mb-[12px]"
+                <div class="md:mb-0 s:mb-[29px]"><img
+                        class="footer-logo w-[180px] h-[65px] lg:w-[152px] lg:h-[55px] md:w-[148px] md:h-[53px] "
                         src="/wp-content/themes/mt/images/logo.svg" alt="logo" />
-                    <p class="text-[22px] leading-[128%] font-medium lg:text-[18px]  md:text-[14px]">
+                    <p
+                        class="address md:hidden text-[22px] leading-[128%] font-medium lg:text-[18px]  md:text-[14px] ">
+                        UAE, The Prime Tower, Business Bay, Dubai, 417228
+                        Finteh Software&nbsp;Design&nbsp;LLC<br />
+                    </p>
+                    <p
+                        class=" contacts md:hidden text-[22px] leading-[128%] font-medium lg:text-[18px]  md:text-[14px] ">
+
+                        <span class="phone">+971 58 590 46 44</span> <br />
+                        manager@moneytransfer.su</p>
+                    <p class="copyrights text-[22px] leading-[128%] font-medium lg:text-[18px]  md:text-[14px]">
                         © 2025&nbsp;&nbsp;Все права защищены</p>
                 </div>
                 <ul
-                    class="flex flex-col gap-[18px] lg:gap-[19px] md:gap-[14px] s:gap-[11px] md:row-start-2 s:mb-[12px] ">
+                    class="footer-menu flex flex-col gap-[18px] lg:gap-[19px] md:gap-[14px] s:gap-[11px] md:row-start-2 s:mb-[12px] ">
                     <li class="leading-[100%]"><a href="#fin-services-section"
                             class="font-medium text-[22px] leading-[122%] lg:text-[18px] md:text-[16px] hover:text-txt-blue">Финансовые
                             услуги</a></li>
@@ -27,7 +37,7 @@
                     </li>
                 </ul>
                 <ul
-                    class="flex flex-col gap-[18px] lg:gap-[19px] md:gap-[14px] s:gap-[11px] lg:justify-self-end md:justify-self-start md:row-start-2 md:col-start-2 s:col-start-1 s:row-start-3 ">
+                    class="footer-docs flex flex-col gap-[18px] lg:gap-[19px] md:gap-[14px] s:gap-[11px] lg:justify-self-end md:justify-self-start md:row-start-2 md:col-start-2 s:col-start-1 s:row-start-3 ">
                     <li class="leading-[100%]"><a href="/wp-content/themes/mt/docs/privacy_policy.pdf" target="_blank"
                             class="font-medium text-[22px] leading-[122%] lg:text-[18px] md:text-[16px] hover:text-txt-blue">Политика
                             конфиденциальности</a></li>
@@ -39,6 +49,17 @@
                             и разработка <br class='md:hidden' />сайта — <span class="underline font-bold">Business
                                 Art</span></a></li>
                 </ul>
+
+                  <p
+                        class="address mobile text-[22px] leading-[128%] font-medium lg:text-[18px]  md:text-[16px] ">
+                        UAE, The Prime Tower, Business Bay, Dubai, 417228 <br />
+                        Finteh Software&nbsp;Design&nbsp;LLC
+                    </p>
+                    <p
+                        class=" contacts mobile text-[22px] leading-[128%] font-medium lg:text-[18px]  md:text-[16px] ">
+
+                        <span class="phone">+971 58 590 46 44</span> <br />
+                        manager@moneytransfer.su</p>
             </div>
             <div class="bg-bg-blue-divider h-[2px] w-full"></div>
             <div
@@ -47,13 +68,14 @@
                     class="text-txt-blue text-[20px] max-w-[824px] leading-[128%] font-medium lg:text-[16px] lg:max-w-[726px] md:max-w-[374px] md:text-[12px] s:text-[14px]  s:max-w-none s:leading-[125%]">
                     Сайт не&nbsp;является публичной офертой и&nbsp;носит исключительно
                     информационный характер. Для получения более точной информации, пожалуйста,
-                    свяжитесь с&nbsp;нами.</p><a target="_blank" id="footer-contact-us-button" href="https://t.me/F4554FM_Sales"
+                    свяжитесь с&nbsp;нами.</p><a target="_blank" id="footer-contact-us-button"
+                    href="https://t.me/F4554FM_Sales"
                     class="button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] shrink-0 mr-[20px] lg:mr-[11px] md:mr-0 md:w-[227px] s:w-full">Связаться
                     с нами</a>
             </div>
         </div>
     </div>
-    
+
 </footer>
 <div></div>
 </div>
@@ -166,14 +188,16 @@
 
                     <div class="promotion-modal__body">
                         <span class="promotion-modal__decor">Акция!</span>
-                        <p class="promotion-modal__text">Скидка <br class="hidden s:inline"/>на&nbsp;первую закупку из&nbsp;Китая вместе с&nbsp;Money Transfer</p>
+                        <p class="promotion-modal__text">Скидка <br class="hidden s:inline" />на&nbsp;первую закупку
+                            из&nbsp;Китая вместе с&nbsp;Money Transfer</p>
                         <p class="promotion-modal__small-text">
                             Делегируйте закупку команде&nbsp;МТ и&nbsp;получите скидку на&nbsp;комиссию сервиса:
                         </p>
                         <div class="promotion-modal__info-board">
                             <div class="promotion-modal__info-block">
-                          
-                                <p class="info-block__text">25&nbsp;000&nbsp;₽, если сумма товаров в&nbsp;заказе от&nbsp;3&nbsp;000&nbsp;000&nbsp;₽</p>
+
+                                <p class="info-block__text">25&nbsp;000&nbsp;₽, если сумма товаров в&nbsp;заказе
+                                    от&nbsp;3&nbsp;000&nbsp;000&nbsp;₽</p>
                             </div>
                             <!-- <div class="promotion-modal__info-block">
                                 <span class="info-block__dot"></span>
@@ -181,16 +205,16 @@
                                     от&nbsp;2&nbsp;000&nbsp;000&nbsp;₽</p>
                             </div> -->
                         </div>
-                
-                    <a id="promotion-modal-get-discount-button" href="https://t.me/F4554FM_Sales" target="_blank"
-                        class="promotion-modal__button button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] s:w-full">Получить
-                        скидку</a>
-                </div>
 
+                        <a id="promotion-modal-get-discount-button" href="https://t.me/F4554FM_Sales" target="_blank"
+                            class="promotion-modal__button button-prime hover:bg-interactive-hover-secondary w-[320px] h-[72px] flex items-center justify-center rounded-[40px] bg-interactive-blue text-txt-white text-[22px] font-semibold leading-[140%] lg:w-[266px] lg:h-[60px] lg:text-[16px] s:text-[14px] s:w-full">Получить
+                            скидку</a>
+                    </div>
+
+                </div>
             </div>
         </div>
     </div>
-</div>
 </div>
 </div>
 </div>

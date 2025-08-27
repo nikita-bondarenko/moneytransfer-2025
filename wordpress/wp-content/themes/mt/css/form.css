@@ -269,6 +269,11 @@ outline: none; /* Убираем стандартный outline */
     box-shadow: none;
 }
 
+.success-message {
+    margin-top: 225px;
+    margin-bottom: 150px;
+}
+
 
 @media (max-width: 1885px) {
   .consultation-section {
@@ -278,6 +283,11 @@ outline: none; /* Убираем стандартный outline */
 
   
   @media (max-width: 1200px) {
+
+    .success-message {
+    margin-top: 140px;
+    margin-bottom: 100px;
+}
   .consultation-section {
     margin-bottom: 64px;
 }
@@ -340,3 +350,4 @@ margin-bottom:32px;
 
   }
   
+

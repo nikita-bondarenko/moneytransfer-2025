@@ -193,6 +193,16 @@
     font-weight: 400;
     font-display: swap;
     src: url(/wp-content/themes/mt/media/Gogh-Regular.woff2) format("woff2");
+
+}
+
+@font-face {
+    font-family: Nunito;
+    font-style: normal;
+    font-weight: 500;
+
+    font-display: swap;
+    src: url(/wp-content/themes/mt/media/Nunito-VariableFont_wght.ttf);
 }
 
 .__className_6afca0 {
